@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SkyscannerTask3" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#0c6cff</item>
+        <item name="colorPrimaryVariant">#084ecf</item>
+        <item name="colorOnPrimary">#ffffff</item>
+    </style>
+</resources>
